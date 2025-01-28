@@ -6,9 +6,9 @@
   "repository": "git@github.com:expo-starter/expo-template.git",
   "license": "Apache-2.0",
   "scripts": {
-    "dev": "expo start --dev-client --clear",
-    "dev:web": "expo start -c --web",
-    "dev:android": "expo start -c --android",
+    "dev": "node init && expo start --dev-client --clear",
+    "dev:web": "node init && expo start -c --web",
+    "dev:android": "node init && expo start -c --android",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "EXPO_USE_FAST_RESOLVER=1  expo start -c --web",
